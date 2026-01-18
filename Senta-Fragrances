@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SÉNTA FRAGRANCES</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <button class="menu-btn" onclick="openMenu()">☰</button>
+
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="SÉNTA FRAGRANCES Logo" />
+    </a>
+  </header>
+
+  <!-- Side Menu -->
+  <nav class="dropdown" id="dropdownMenu">
+    <button class="close-btn" onclick="closeMenu()">×</button>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#" onclick="openAboutWindow()">About</a>
+    <a href="#" onclick="openContactWindow()">Contact</a>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+  <!-- Contact Modal -->
+  <div class="modal" id="contactWindow">
+    <button class="close-btn dark" onclick="closeContactWindow()">×</button>
+    <h3>Contact Us</h3>
+    <p><b>Phone:</b> +92 123 456 78</p>
+    <p><b>Email:</b> mywebsite@gmail.com</p>
+  </div>
+
+  <!-- About Modal -->
+  <div class="modal" id="aboutWindow">
+    <button class="close-btn dark" onclick="closeAboutWindow()">×</button>
+    <h3>About SÉNTA</h3>
+    <p>
+      At SÉNTA, fragrance is more than a scent — it’s a signature.
+      We blend premium notes to create bold, elegant perfumes that stay with you.
+    </p>
+    <p class="team">Website created by: Taha, Emad, Eraj, Umamah</p>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="images/hero-main.png" alt="SÉNTA Hero" />
+    <div class="hero-text">
+      <h1>Crafted to linger.</h1>
+      <p>Premium fragrances with a bold, luxury vibe.</p>
+      <a class="btn" href="products.html">Shop Collection</a>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="container overview">
+    <h2>Brand Overview</h2>
+    <p>
+      Sénta Fragrances is built around elegance, confidence, and long-lasting impressions.
+      Every bottle is designed to feel premium — from the first spray to the final note.
+    </p>
+  </section>
+
+  <!-- Featured -->
+  <section class="container">
+    <div class="section-head">
+      <h2>Featured</h2>
+      <a class="link" href="products.html">View all →</a>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="images/product-amber.png" alt="SÉNTA Amber Noir" />
+        <h3>SÉNTA Amber Noir</h3>
+        <p>Warm amber, deep and luxurious.</p>
+        <div class="price-row">
+          <span class="price">Rs 15,000</span>
+          <a class="btn small" href="checkout.html?price=15000&name=SÉNTA%20Amber%20Noir">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-ocean.png" alt="SÉNTA Aqua" />
+        <h3>SÉNTA Aqua</h3>
+        <p>Fresh ocean vibe with clean energy.</p>
+        <div class="price-row">
+          <span class="price">Rs 7,800</span>
+          <a class="btn small" href="checkout.html?price=7800&name=SÉNTA%20Aqua">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-smoke.png" alt="SÉNTA Smoke" />
+        <h3>SÉNTA Smoke</h3>
+        <p>Mysterious smoky notes for night wear.</p>
+        <div class="price-row">
+          <span class="price">Rs 18,999</span>
+          <a class="btn small" href="checkout.html?price=18999&name=SÉNTA%20Smoke">Buy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banners -->
+  <section class="big-img">
+    <img src="images/hero-dark.png" alt="SÉNTA Banner Dark" />
+  </section>
+
+  <section class="big-img">
+    <img src="images/hero-light.png" alt="SÉNTA Banner Light" />
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 — SÉNTA FRAGRANCES</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — SÉNTA FRAGRANCES</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <button class="menu-btn" onclick="openMenu()">☰</button>
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="Logo" />
+    </a>
+  </header>
+
+  <nav class="dropdown" id="dropdownMenu">
+    <button class="close-btn" onclick="closeMenu()">×</button>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#" onclick="openAboutWindow()">About</a>
+    <a href="#" onclick="openContactWindow()">Contact</a>
+  </nav>
+
+  <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+  <div class="modal" id="contactWindow">
+    <button class="close-btn dark" onclick="closeContactWindow()">×</button>
+    <h3>Contact Us</h3>
+    <p><b>Phone:</b> +92 123 456 78</p>
+    <p><b>Email:</b> mywebsite@gmail.com</p>
+  </div>
+
+  <div class="modal" id="aboutWindow">
+    <button class="close-btn dark" onclick="closeAboutWindow()">×</button>
+    <h3>About SÉNTA</h3>
+    <p>Luxury fragrances designed for confident moments.</p>
+  </div>
+
+  <section class="container page-head">
+    <h1>Our Collection</h1>
+    <p>Pick the one that matches your vibe.</p>
+  </section>
+
+  <section class="container">
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="images/product-amber.png" alt="SÉNTA Amber Noir" />
+        <h3>SÉNTA Amber Noir</h3>
+        <p>Warm amber and rich depth.</p>
+        <div class="price-row">
+          <span class="price">Rs 15,000</span>
+          <a class="btn small" href="checkout.html?price=15000&name=SÉNTA%20Amber%20Noir">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-smoke.png" alt="SÉNTA Smoke" />
+        <h3>SÉNTA Smoke</h3>
+        <p>Dark smoky notes with mystery.</p>
+        <div class="price-row">
+          <span class="price">Rs 18,999</span>
+          <a class="btn small" href="checkout.html?price=18999&name=SÉNTA%20Smoke">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-stone.png" alt="SÉNTA Pure Stone" />
+        <h3>SÉNTA Pure Stone</h3>
+        <p>Clean, calm, and minimal.</p>
+        <div class="price-row">
+          <span class="price">Rs 12,000</span>
+          <a class="btn small" href="checkout.html?price=12000&name=SÉNTA%20Pure%20Stone">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-ocean.png" alt="SÉNTA Aqua" />
+        <h3>SÉNTA Aqua</h3>
+        <p>Fresh aquatic vibe for summer.</p>
+        <div class="price-row">
+          <span class="price">Rs 7,800</span>
+          <a class="btn small" href="checkout.html?price=7800&name=SÉNTA%20Aqua">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-citrus.png" alt="SÉNTA Citrus Gold" />
+        <h3>SÉNTA Citrus Gold</h3>
+        <p>Bright citrus with energetic notes.</p>
+        <div class="price-row">
+          <span class="price">Rs 8,000</span>
+          <a class="btn small" href="checkout.html?price=8000&name=SÉNTA%20Citrus%20Gold">Buy</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/product-gold.png" alt="SÉNTA Royale" />
+        <h3>SÉNTA Royale</h3>
+        <p>Premium signature scent, ultra-luxury.</p>
+        <div class="price-row">
+          <span class="price">Rs 5,500</span>
+          <a class="btn small" href="checkout.html?price=5500&name=SÉNTA%20Royale">Buy</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 — SÉNTA FRAGRANCES</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+function openMenu() {
+  document.getElementById("dropdownMenu").classList.add("show");
+  document.getElementById("overlay").style.display = "block";
+}
+
+function closeMenu() {
+  document.getElementById("dropdownMenu").classList.remove("show");
+  document.getElementById("overlay").style.display = "none";
+}
+
+function closeAll() {
+  closeMenu();
+  closeContactWindow();
+  closeAboutWindow();
+}
+
+function openContactWindow() {
+  document.getElementById("contactWindow").style.display = "block";
+  document.getElementById("overlay").style.display = "block";
+}
+
+function closeContactWindow() {
+  const el = document.getElementById("contactWindow");
+  if (el) el.style.display = "none";
+}
+
+function openAboutWindow() {
+  document.getElementById("aboutWindow").style.display = "block";
+  document.getElementById("overlay").style.display = "block";
+}
+
+function closeAboutWindow() {
+  const el = document.getElementById("aboutWindow");
+  if (el) el.style.display = "none";
+}
+
+/* Checkout fill */
+window.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const price = parseInt(params.get("price")) || 0;
+  const name = params.get("name") || "Product";
+  const shipping = 200;
+
+  const productName = document.getElementById("productName");
+  const productPrice = document.getElementById("productPrice");
+  const totalAmount = document.getElementById("totalAmount");
+
+  if (productName) productName.innerText = name;
+  if (productPrice) productPrice.innerText = price;
+  if (totalAmount) totalAmount.innerText = price + shipping;
+});
+
+function checkForm() {
+  const fullName = document.getElementById("fullName");
+  const email = document.getElementById("email");
+  const country = document.getElementById("country");
+  const city = document.getElementById("city");
+  const postalCode = document.getElementById("postalCode");
+  const phone = document.getElementById("phone");
+
+  if (!fullName.value.trim() || !email.value.trim() || !country.value || !city.value || !postalCode.value.trim() || !phone.value.trim()) {
+    showPopup("Please fill all details.");
+    return;
+  }
+
+  showPopup("Your order has been placed ✅");
+}
+
+function showPopup(message) {
+  const popup = document.getElementById("popup");
+  const text = document.getElementById("popupText");
+  if (popup && text) {
+    text.innerText = message;
+    popup.style.display = "block";
+  }
+}
+
+function hidePopup() {
+  const popup = document.getElementById("popup");
+  if (popup) popup.style.display = "none";
+}
+
+/* Basic reset */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+/* Reusable container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: gold;
+  color: #111;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover { opacity: 0.9; }
+.btn.small { padding: 8px 12px; border-radius: 8px; }
+.btn.full { width: 100%; margin-top: 12px; }
+
+/* Header */
+.header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-btn {
+  position: absolute;
+  left: 18px;
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.logo img {
+  width: 220px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* Hero */
+.hero { position: relative; }
+.hero img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  display: block;
+}
+.hero-text {
+  position: absolute;
+  left: 8%;
+  bottom: 15%;
+  background: rgba(255,255,255,0.85);
+  padding: 20px;
+  border-radius: 14px;
+  max-width: 460px;
+}
+.hero-text h1 { margin: 0 0 10px; font-size: 40px; }
+.hero-text p { margin: 0 0 14px; color: #333; }
+
+/* Overview */
+.overview {
+  padding: 40px 0;
+  text-align: center;
+}
+.overview h2 { font-size: 34px; margin-bottom: 10px; }
+.overview p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Page heading */
+.page-head {
+  padding: 30px 0 10px;
+  text-align: center;
+}
+.page-head h1 { margin: 0 0 8px; font-size: 36px; }
+.page-head p { margin: 0; color: #555; }
+
+/* Section header */
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0 18px;
+}
+.link {
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+.link:hover { text-decoration: underline; }
+
+/* Products grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding-bottom: 40px;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  padding-bottom: 14px;
+  transition: transform 0.2s ease;
+}
+.product-card:hover { transform: translateY(-4px); }
+
+.product-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card h3 { margin: 12px 12px 6px; }
+.product-card p {
+  margin: 0 12px 12px;
+  color: #555;
+  font-size: 14px;
+}
+
+.price-row {
+  margin: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.price { font-weight: bold; }
+
+/* Big banners */
+.big-img img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  display: block;
+  margin: 14px 0;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+/* Side menu */
+.dropdown {
+  position: fixed;
+  top: 0;
+  left: -320px;
+  width: 280px;
+  height: 100vh;
+  background: #111;
+  padding: 20px;
+  transition: left 0.25s ease;
+  z-index: 2000;
+}
+.dropdown.show { left: 0; }
+.dropdown a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 14px 0;
+  font-size: 18px;
+}
+
+.close-btn {
+  font-size: 34px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: block;
+  margin-left: auto;
+}
+.close-btn.dark { color: #111; }
+
+/* Overlay */
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1500;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 520px;
+  max-width: 92%;
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  z-index: 3000;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+.team { margin-top: 12px; color: #555; font-weight: bold; }
+
+/* Checkout */
+.checkout { padding: 30px 20px; }
+.summary-box {
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 14px;
+  margin: 14px 0;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.total-line { margin-top: 10px; }
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.form-grid input, .form-grid select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Popup */
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  z-index: 4000;
+}
+.popup-box {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  max-width: 360px;
+  margin: 180px auto;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-grid { grid-template-columns: 1fr; }
+  .hero-text h1 { font-size: 32px; }
+}
+
+@media (max-width: 560px) {
+  .products-grid { grid-template-columns: 1fr; }
+  .hero img { height: 60vh; }
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — SÉNTA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <button class="menu-btn" onclick="openMenu()">☰</button>
+    <a class="logo" href="index.html">
+      <img src="images/logo.png" alt="Logo" />
+    </a>
+  </header>
+
+  <nav class="dropdown" id="dropdownMenu">
+    <button class="close-btn" onclick="closeMenu()">×</button>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="#" onclick="openAboutWindow()">About</a>
+    <a href="#" onclick="openContactWindow()">Contact</a>
+  </nav>
+
+  <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+  <div class="modal" id="contactWindow">
+    <button class="close-btn dark" onclick="closeContactWindow()">×</button>
+    <h3>Contact Us</h3>
+    <p><b>Email:</b> mywebsite@gmail.com</p>
+  </div>
+
+  <div class="modal" id="aboutWindow">
+    <button class="close-btn dark" onclick="closeAboutWindow()">×</button>
+    <h3>About SÉNTA</h3>
+    <p>Luxury fragrances designed for confident moments.</p>
+  </div>
+
+  <section class="container checkout">
+    <h1>Checkout</h1>
+
+    <div class="summary-box">
+      <div>Product: <b id="productName">Product</b></div>
+      <div>Price: Rs <b id="productPrice">0</b></div>
+      <div>Shipping: Rs <b>200</b></div>
+      <div class="total-line">Total: Rs <b id="totalAmount">0</b></div>
+    </div>
+
+    <div class="form-grid">
+      <input type="text" placeholder="Full Name" id="fullName" />
+      <input type="email" placeholder="Email" id="email" />
+
+      <select id="country">
+        <option value="">Select your country</option>
+        <option>Pakistan</option>
+        <option>Saudi Arabia</option>
+        <option>Canada</option>
+        <option>Australia</option>
+        <option>Spain</option>
+        <option>Germany</option>
+        <option>United States</option>
+      </select>
+
+      <select id="city">
+        <option value="">Select your city</option>
+        <option>Karachi</option>
+        <option>Islamabad</option>
+        <option>Lahore</option>
+        <option>Nawabshah</option>
+        <option>Larkana</option>
+        <option>Sukkur</option>
+        <option>Hyderabad</option>
+        <option>Rawalpindi</option>
+      </select>
+
+      <input type="text" placeholder="Postal Code" id="postalCode" />
+      <input type="text" placeholder="Phone Number" id="phone" />
+    </div>
+
+    <button class="btn full" onclick="checkForm()">Place Order</button>
+
+    <div class="popup" id="popup" onclick="hidePopup()">
+      <div class="popup-box" id="popupText"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 — SÉNTA FRAGRANCES</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
